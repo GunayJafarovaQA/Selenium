@@ -1,3 +1,5 @@
+package tests;
+
 import io.github.bonigarcia.wdm.WebDriverManager;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
@@ -12,8 +14,6 @@ public class SlidersTest {
     private WebDriver driver;
     private SlidersPage slidersPage;
 
-    // Hər testdən əvvəl brauzeri təzədən açırıq ki, hər test öz-özündən asılı
-    // olmasın (default dəyərlər — 50°C / 75% — hər dəfə sıfırlansın).
     @BeforeMethod
     public void setUp() {
         WebDriverManager.chromedriver().setup();
